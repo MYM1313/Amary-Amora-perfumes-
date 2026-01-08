@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Product } from '../types';
+import { Product } from '../types.ts';
 import { X, ArrowRight, Instagram, ChevronLeft, ChevronRight } from 'lucide-react';
 
 interface ProductDetailProps {

@@ -1,6 +1,6 @@
 import React from 'react';
-import SectionTitle from './SectionTitle';
-import { Review } from '../types';
+import SectionTitle from './SectionTitle.tsx';
+import { Review } from '../types.ts';
 import { Star } from 'lucide-react';
 
 const reviews: Review[] = [

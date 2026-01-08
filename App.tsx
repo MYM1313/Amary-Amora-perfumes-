@@ -1,16 +1,16 @@
 import React, { useState } from 'react';
-import Header from './components/Header';
-import Hero from './components/Hero';
-import Collection from './components/Collection';
-import Fragments from './components/Fragments';
-import WhyAmary from './components/WhyAmary';
-import Heritage from './components/Heritage';
-import Essence from './components/Essence';
-import Reviews from './components/Reviews';
-import Connect from './components/Connect';
-import Footer from './components/Footer';
-import ProductDetail from './components/ProductDetail';
-import { Product } from './types';
+import Header from './components/Header.tsx';
+import Hero from './components/Hero.tsx';
+import Collection from './components/Collection.tsx';
+import Fragments from './components/Fragments.tsx';
+import WhyAmary from './components/WhyAmary.tsx';
+import Heritage from './components/Heritage.tsx';
+import Essence from './components/Essence.tsx';
+import Reviews from './components/Reviews.tsx';
+import Connect from './components/Connect.tsx';
+import Footer from './components/Footer.tsx';
+import ProductDetail from './components/ProductDetail.tsx';
+import { Product } from './types.ts';
 
 const App: React.FC = () => {
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);

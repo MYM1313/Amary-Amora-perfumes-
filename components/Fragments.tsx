@@ -1,6 +1,6 @@
 import React from 'react';
-import SectionTitle from './SectionTitle';
-import { Fragment } from '../types';
+import SectionTitle from './SectionTitle.tsx';
+import { Fragment } from '../types.ts';
 
 const fragments: Fragment[] = [
   {

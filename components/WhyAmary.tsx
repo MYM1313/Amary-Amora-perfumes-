@@ -1,6 +1,6 @@
 import React from 'react';
-import SectionTitle from './SectionTitle';
-import { Feature } from '../types';
+import SectionTitle from './SectionTitle.tsx';
+import { Feature } from '../types.ts';
 import { Sparkles, History, Wind, Clock } from 'lucide-react';
 
 const features: Feature[] = [

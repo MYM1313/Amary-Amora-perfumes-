@@ -1,6 +1,6 @@
 import React from 'react';
-import SectionTitle from './SectionTitle';
-import { Product } from '../types';
+import SectionTitle from './SectionTitle.tsx';
+import { Product } from '../types.ts';
 import { Instagram } from 'lucide-react';
 
 export const products: Product[] = [

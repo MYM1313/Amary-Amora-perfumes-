@@ -4,7 +4,6 @@ import { Instagram, Mail } from 'lucide-react';
 const Connect: React.FC = () => {
   return (
     <section id="contact" className="py-24 bg-white flex items-center justify-center relative overflow-hidden">
-      {/* Background glow enhancement */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-gold/5 blur-[150px] rounded-full pointer-events-none" />
 
       <div className="w-full max-w-2xl mx-6 relative z-10 group">
@@ -20,6 +19,8 @@ const Connect: React.FC = () => {
           <div className="flex flex-col sm:flex-row gap-5 justify-center max-w-md mx-auto">
             <a 
               href="https://instagram.com/amaryaroma" 
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-white text-brand-dark shadow-[0_10px_20px_rgba(0,0,0,0.03)] hover:text-brand-gold border border-black/5 hover:border-brand-gold/20 transition-all duration-500 w-full transform hover:scale-105"
             >
               <Instagram size={16} />

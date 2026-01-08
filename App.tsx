@@ -30,7 +30,6 @@ const App: React.FC = () => {
       </main>
       <Footer />
 
-      {/* Product Detail Overlay */}
       {selectedProduct && (
         <ProductDetail 
           product={selectedProduct} 
